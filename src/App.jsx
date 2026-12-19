@@ -1,3 +1,4 @@
+import React from "react";
 import { useMemo, useState } from "react";
 import { ArrowUpRight, ArrowDownRight, Menu, X, Search, MessageCircle, Sparkles } from "lucide-react";
 
